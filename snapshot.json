@@ -199,6 +199,12 @@
       "desc": "Open Cursor IDE for cwd"
     },
     {
+      "name": "/claude-approvals",
+      "category": "Setup",
+      "color": "noncode",
+      "desc": "Approvals policy & classifiers"
+    },
+    {
       "name": "/claude-automation-recommender",
       "category": "Setup",
       "color": "noncode",

@@ -1,1 +1,1 @@
-{"version": "1.40", "lastGenerated": "2026-10-03T00:00:00Z", "note": "Added claude purge subcommand; removed --client-data-url flag and claude project subcommand"}
+{"version": "1.41", "lastGenerated": "2026-11-24T00:00:00Z", "note": "Added /claude-approvals skill (Setup)"}
