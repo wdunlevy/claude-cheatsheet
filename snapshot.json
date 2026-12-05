@@ -443,6 +443,7 @@
     "--restricted"
   ],
   "cliSubcommands": [
+    "claude accept-program",
     "claude agents",
     "claude attach",
     "claude auth",
