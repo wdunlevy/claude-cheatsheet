@@ -1,1 +1,1 @@
-{"version": "1.42", "lastGenerated": "2026-12-05T00:00:00Z", "note": "Added claude accept-program subcommand"}
+{"version": "1.43", "lastGenerated": "2026-12-12T00:00:00Z", "note": "Added /eval-builder skill (Setup) and --allow-account-switch CLI flag"}

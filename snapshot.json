@@ -223,6 +223,12 @@
       "desc": "Customize shortcuts"
     },
     {
+      "name": "/eval-builder",
+      "category": "Setup",
+      "color": "noncode",
+      "desc": "Tune code-review & approvals on past"
+    },
+    {
       "name": "/fewer-permission-prompts",
       "category": "Setup",
       "color": "noncode",
@@ -421,6 +427,7 @@
     "--no-session-persistence",
     "--from-pr",
     "--fork-session",
+    "--allow-account-switch",
     "--session-id",
     "--brief",
     "--fallback-model",
